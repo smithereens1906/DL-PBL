@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+.env
+
+# Dataset (large; download via prepare_dataset.py)
+data/
+samples.json
+.dataset_progress
+.dataset_ready
+
+# Training logs / progress (regenerated)
+.training_progress.json
+train_log.txt
+train_bg.log
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
